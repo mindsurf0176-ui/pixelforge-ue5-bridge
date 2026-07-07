@@ -17,7 +17,7 @@ from .naming import frame_asset_name, sheet_asset_name, to_pascal
 PIXEL_ART_TEXTURE_SETTINGS: dict[str, object] = {
     "filter": "TF_Nearest",
     "mip_gen_settings": "TMGS_NoMipmaps",
-    "compression_settings": "TC_EditorIcon",  # 에디터 표시명: UserInterface2D (RGBA)
+    "compression_settings": "TC_EditorIcon",  # 표시명: UserInterface2D (RGBA), UE 5.7+에서는 Uncompressed (RGBA8)
     "lod_group": "TEXTUREGROUP_Pixels2D",
     "srgb": True,
     "never_stream": True,
