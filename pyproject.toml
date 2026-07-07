@@ -1,0 +1,13 @@
+[project]
+name = "pixelforge-ue5-bridge"
+version = "0.1.0"
+description = "PixelForge 도트 스프라이트 세트를 UE5 에디터 Python으로 자동 임포트하는 브리지 — 일괄 임포트·픽셀아트 텍스처 설정·네이밍 감사"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Minseo Lee", email = "mindsurf0176@gmail.com" }]
+keywords = ["unreal-engine", "ue5", "editor-scripting", "pixel-art", "asset-pipeline", "automation", "technical-artist"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
